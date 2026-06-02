@@ -1,0 +1,84 @@
+header{
+    border: solid black;
+}
+*{
+    margin: 2px;
+    padding: 0;
+    box-sizing: border-box;
+}
+#logo{
+    /* margin: 8px; */
+    background-color: yellow;
+    display: inline-block;
+    font-size: 16px;
+    padding: 10px 15px;
+    font-weight: 600;
+    font-style: italic;
+    border-radius: 10%;
+}
+#travel{
+    /* margin: 8px; */
+    background-color: rgb(158, 158, 158);
+    display: inline-block;
+    font-size: 16px;
+    padding: 10px 15px;
+    font-weight: 600;
+    font-style: italic;
+    border-radius: 10%;
+}
+#location{
+    display: inline-block;
+    font-weight: 600;
+    font-size: 16px;
+    margin-left: 76%;
+    
+}
+.middle input{
+    /* margin-left: 8px; */
+    width: 70%;
+    outline: none;
+    padding: 10px;
+    border-radius: 8px;
+    border:solid dodgerblue;
+    margin-right: 200px;
+    
+}
+span{
+    margin-left: 27px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.bottom .box{
+    /* margin-left: 8px; */
+    display: inline-block;
+    width: 60px;
+    height: 30px;
+    background-color: blue;
+}
+.box{
+    margin-left: 21px;
+    margin-right: 21px;
+}
+.img {
+    display: inline-block;
+}
+#hero img{
+    
+    border-radius: 8%;
+}
+.item{
+    display: inline-block;
+}
+footer{
+    background-color: black;
+    color: white;
+}
+#description,#about,#help{
+    display: inline-block;
+    vertical-align:top ;
+    margin-left:15%;
+
+}
+.copyright{
+    text-align: center;
+}

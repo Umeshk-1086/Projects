@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+#boundary{
+    height: 500px;
+    width: 300px;
+    margin: 10px;
+    border: 5px solid black;
+    align-items: center;
+}
+#info{
+    margin-top: 25px;
+    margin-left: 70px;
+}
+#avatarborder{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    margin-left: 100px;
+    margin-top: 25px;
+    border: 2px solid black;
+}
+p{
+    margin-left: 100px;
+    margin-top: 25px;
+}
+button{
+    margin-left: 125px;
+    height: 25px;
+    width: 50px;
+}

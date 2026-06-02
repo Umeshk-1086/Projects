@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <style>
+        header{
+            display: flex;
+            justify-content: center;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        main{
+            display: block;
+            justify-content: center;
+            align-items: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Job Application Form</h1>
+    </header>
+    <!-- The Registration form -->
+    <main>
+            <form action="#">
+                <!-- Personal Details -->
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Jhon Doe" required>
+                    <br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="emial" placeholder="abc@example.com" required>
+                    <br>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" placeholder="********" required>
+                    <br>
+                    <label for="contact">Contact:</label>
+                    <input type="tel" id="contact" placeholder="99685*****">
+                    <br>
+                    <label for="dob">DOB:</label>
+                    <input type="date" id="dob">
+                </fieldset>
+                <hr width="500px">
+                <!-- Gender Information -->
+                <fieldset id="gender">
+                    <legend>
+                        Gender Information
+                    </legend>
+                    <label for="male">Male:</label>
+                    <input type="radio" name="gender" id="male">
+                    <label for="female">Female:</label>
+                    <input type="radio" name="gender" id="female">
+                    <label for="other">Other:</label>
+                    <input type="radio" name="gender" id="other">
+                </fieldset>
+                <hr width="500px">
+                <br>
+                <!-- skills -->
+                 <fieldset>
+                    <legend>Skills</legend>
+                    <input type="checkbox" id="ai_dev">
+                    <label for="course">Ai_Dev</label>
+                    <br>
+                    <input type="checkbox" id="cloud">
+                    <label for="course">Cloud</label>
+                    <br>
+                    <input type="checkbox" id="BDA">
+                    <label for="course">BDA</label>
+                    <br>
+                 </fieldset>
+                 <hr width="500px">
+
+                 <fieldset>
+                    <legend>Additional Information</legend>
+                    <label for="experience">Years of Experience</label>
+                    <select name="" id="experience">
+                        <option disabled  selected>Select here</option>
+                        <option value="fresher">Fresher</option>
+                        <option value="1">1+Years</option>
+                        <option value="2">2+Years</option>
+                        <option value="3">3+Years</option>
+                    </select>
+                    <br>
+                    <label for="location">Prefered Location</label>
+                    <select name="" id="location">
+                        <option disabled  selected>Select here</option>
+                        <option value="mh1">Mumbai</option>
+                        <option value="mh2">Pune</option>
+                        <option value="ka">Banglore</option>
+                        <option value="gj">Vadodara</option>
+                    </select>
+                    <label for="resume">Upload Resume</label>
+                    <input type="file" id="resume" maxlength="10MB" minlength="2KB" accept=".pdf,.html">
+                 </fieldset>
+                 <!-- submit button -->
+                  <button type="submit">Submit</button>
+                  <button type="reset">Reset</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
