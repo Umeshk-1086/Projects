@@ -1,0 +1,55 @@
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+h1{
+    color: white;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    margin: 150px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.items{
+    height: 800px;
+    width: 500px;
+    background-color: black
+    justify-content space-evenly;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+.images{
+    height: 200px;
+    width: 200px;
+
+    background-color: black;
+    
+}
+.images img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+h2{
+    background-color: black;
+    color: white;
+    
+}
+h1{
+    
+    color: white;
+}
