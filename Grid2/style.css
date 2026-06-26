@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.container{
+    width: 900px;
+    display: grid;
+    gap: 15px;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    grid-template-rows: 140px 140px 100px 100px;
+    grid-template-areas:
+        "left cen1 cen2 right"
+        "left cen3 cen4 right"
+        "mid mid mid mid"
+        "bot1 bot2 bot2 bot3";
+}
+
+.box{ 
+    border: 3px solid   red;
+    background: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one{
+    grid-area: left;
+}
+
+.six{
+    grid-area: right;
+}
+
+.two{
+    grid-area: cen1;
+}
+
+.three{
+    grid-area: cen2;
+}
+
+.four{
+    grid-area: cen3;
+}
+
+.five{
+    grid-area: cen4;
+}
+
+.seven{
+    grid-area: mid;
+}
+
+.eight{
+    grid-area: bot1;
+}
+
+.nine{
+    grid-area: bot2;
+}
+
+.ten{
+    grid-area: bot3;
+}
